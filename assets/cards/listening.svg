@@ -1,15 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 168" width="460" height="168" role="img" aria-label="Listening, from ListenBrainz — awaiting first sync">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 168" width="460" height="168" role="img" aria-label="Most played last week, from ListenBrainz">
   <rect x="0.5" y="0.5" width="459" height="167" rx="10" fill="#0D0A1C" stroke="#2C2452"/>
-  <text x="20" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="3.2" fill="#8E7FD8">LISTENING · LISTENBRAINZ</text>
-  <g fill="#CFC3F5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" letter-spacing="0.6">
-    <text x="20" y="66">▮▮▮▮▮▮▮</text>
-    <text x="20" y="94">▮▮▮▮▮▮▮</text>
-    <text x="20" y="122">▮▮▮▮▮▮▮</text>
-  </g>
-  <g fill="#6C6094" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1.8">
-    <text x="130" y="66">—</text>
-    <text x="130" y="94">—</text>
-    <text x="130" y="122">—</text>
-  </g>
-  <text x="20" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8" letter-spacing="2.2" fill="#4B4270">AWAITING FIRST SYNC · PROFILE-CARDS WORKFLOW</text>
+  <text x="20" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="3.2" fill="#8E7FD8">LAST WEEK · LISTENBRAINZ</text>
+  <text x="20" y="66" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1.4" fill="#4B4270">01</text>
+  <text x="46" y="66" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" letter-spacing="0.4" fill="#CFC3F5">ARCADIA</text>
+  <text x="404" y="66" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1.2" fill="#6C6094">ヰ世界情緒</text>
+  <text x="440" y="66" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1.2" fill="#4B4270">×8</text>
+  <text x="20" y="94" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1.4" fill="#4B4270">02</text>
+  <text x="46" y="94" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" letter-spacing="0.4" fill="#CFC3F5">シリウスの心臓</text>
+  <text x="404" y="94" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1.2" fill="#6C6094">ヰ世界情緒</text>
+  <text x="440" y="94" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1.2" fill="#4B4270">×6</text>
+  <text x="20" y="122" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1.4" fill="#4B4270">03</text>
+  <text x="46" y="122" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" letter-spacing="0.4" fill="#CFC3F5">追憶</text>
+  <text x="404" y="122" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1.2" fill="#6C6094">V.W.P</text>
+  <text x="440" y="122" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1.2" fill="#4B4270">×5</text>
+  <text x="20" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8" letter-spacing="2.2" fill="#4B4270">SYNCED 2026.12.11 · LISTENBRAINZ</text>
 </svg>
