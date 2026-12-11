@@ -1,17 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 168" width="460" height="168" role="img" aria-label="Weekly WakaTime summary — awaiting first sync">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 168" width="460" height="168" role="img" aria-label="Weekly WakaTime summary">
   <rect x="0.5" y="0.5" width="459" height="167" rx="10" fill="#0D0A1C" stroke="#2C2452"/>
   <text x="20" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="3.2" fill="#8E7FD8">THIS WEEK · WAKATIME</text>
-  <g>
-    <rect x="20" y="48" width="420" height="6" rx="3" fill="#1B1536"/>
-    <rect x="20" y="48" width="126" height="6" rx="3" fill="#6F5BB5" opacity="0.85"/>
-    <rect x="20" y="66" width="72" height="4" rx="2" fill="#4B4270"/>
-    <rect x="88" y="66" width="0" height="4" rx="2" fill="#2C2452"/>
-  </g>
-  <g fill="#6C6094" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1.8">
-    <text x="20" y="98">language —</text>
-    <text x="20" y="118">editor —</text>
-    <text x="240" y="98">total —</text>
-    <text x="240" y="118">daily avg —</text>
-  </g>
-  <text x="20" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8" letter-spacing="2.2" fill="#4B4270">AWAITING FIRST SYNC · PROFILE-CARDS WORKFLOW</text>
+  <text x="440" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="2.4" fill="#4B4270">7d</text>
+  <text x="20" y="66" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" letter-spacing="1" fill="#CFC3F5">29h 37m</text>
+  <text x="150" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="2.2" fill="#4B4270">CODED</text>
+  <text x="20" y="96" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1.2" fill="#6C6094">Markdown</text>
+  <rect x="150" y="89" width="250" height="4" rx="2" fill="#1B1536"/>
+  <rect x="150" y="89" width="124" height="4" rx="2" fill="#6F5BB5"/>
+  <text x="440" y="96" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1.2" fill="#4B4270">49%</text>
+  <text x="20" y="116" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1.2" fill="#6C6094">Other</text>
+  <rect x="150" y="109" width="250" height="4" rx="2" fill="#1B1536"/>
+  <rect x="150" y="109" width="72" height="4" rx="2" fill="#6F5BB5"/>
+  <text x="440" y="116" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1.2" fill="#4B4270">29%</text>
+  <text x="20" y="136" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1.2" fill="#6C6094">TeX</text>
+  <rect x="150" y="129" width="250" height="4" rx="2" fill="#1B1536"/>
+  <rect x="150" y="129" width="13" height="4" rx="2" fill="#6F5BB5"/>
+  <text x="440" y="136" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1.2" fill="#4B4270">5%</text>
+  <text x="20" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8" letter-spacing="2.2" fill="#4B4270">SYNCED 2026.12.11 · WAKATIME</text>
 </svg>
