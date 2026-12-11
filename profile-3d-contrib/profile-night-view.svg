@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="3D contribution map — awaiting first sync">
+  <rect x="0.5" y="0.5" width="899" height="279" rx="12" fill="#0A0816" stroke="#2C2452"/>
+  <text x="28" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="3.6" fill="#8E7FD8">3D CONTRIBUTION MAP</text>
+  <text x="450" y="152" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="2.6" fill="#6C6094">awaiting first sync</text>
+  <text x="450" y="178" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="2.2" fill="#4B4270">yoshi389111/github-profile-3d-contrib · profile-cards workflow</text>
+  <g fill="#2C2452">
+    <circle cx="120" cy="232" r="2"/><circle cx="160" cy="232" r="2"/><circle cx="200" cy="232" r="2"/><circle cx="240" cy="232" r="2"/><circle cx="280" cy="232" r="2"/><circle cx="320" cy="232" r="2"/><circle cx="360" cy="232" r="2"/><circle cx="400" cy="232" r="2"/><circle cx="440" cy="232" r="2"/><circle cx="480" cy="232" r="2"/><circle cx="520" cy="232" r="2"/><circle cx="560" cy="232" r="2"/><circle cx="600" cy="232" r="2"/><circle cx="640" cy="232" r="2"/><circle cx="680" cy="232" r="2"/><circle cx="720" cy="232" r="2"/><circle cx="760" cy="232" r="2"/><circle cx="800" cy="232" r="2"/>
+  </g>
+</svg>

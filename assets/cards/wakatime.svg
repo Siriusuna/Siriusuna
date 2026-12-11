@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 168" width="460" height="168" role="img" aria-label="Weekly WakaTime summary — awaiting first sync">
+  <rect x="0.5" y="0.5" width="459" height="167" rx="10" fill="#0D0A1C" stroke="#2C2452"/>
+  <text x="20" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="3.2" fill="#8E7FD8">THIS WEEK · WAKATIME</text>
+  <g>
+    <rect x="20" y="48" width="420" height="6" rx="3" fill="#1B1536"/>
+    <rect x="20" y="48" width="126" height="6" rx="3" fill="#6F5BB5" opacity="0.85"/>
+    <rect x="20" y="66" width="72" height="4" rx="2" fill="#4B4270"/>
+    <rect x="88" y="66" width="0" height="4" rx="2" fill="#2C2452"/>
+  </g>
+  <g fill="#6C6094" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1.8">
+    <text x="20" y="98">language —</text>
+    <text x="20" y="118">editor —</text>
+    <text x="240" y="98">total —</text>
+    <text x="240" y="118">daily avg —</text>
+  </g>
+  <text x="20" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8" letter-spacing="2.2" fill="#4B4270">AWAITING FIRST SYNC · PROFILE-CARDS WORKFLOW</text>
+</svg>

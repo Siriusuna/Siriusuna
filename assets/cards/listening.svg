@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 168" width="460" height="168" role="img" aria-label="Listening, from ListenBrainz — awaiting first sync">
+  <rect x="0.5" y="0.5" width="459" height="167" rx="10" fill="#0D0A1C" stroke="#2C2452"/>
+  <text x="20" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="3.2" fill="#8E7FD8">LISTENING · LISTENBRAINZ</text>
+  <g fill="#CFC3F5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" letter-spacing="0.6">
+    <text x="20" y="66">▮▮▮▮▮▮▮</text>
+    <text x="20" y="94">▮▮▮▮▮▮▮</text>
+    <text x="20" y="122">▮▮▮▮▮▮▮</text>
+  </g>
+  <g fill="#6C6094" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1.8">
+    <text x="130" y="66">—</text>
+    <text x="130" y="94">—</text>
+    <text x="130" y="122">—</text>
+  </g>
+  <text x="20" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8" letter-spacing="2.2" fill="#4B4270">AWAITING FIRST SYNC · PROFILE-CARDS WORKFLOW</text>
+</svg>
