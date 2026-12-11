@@ -167,8 +167,9 @@ const summaries = async (token) => {
     if (res.status === 200) {
       const data = (await res.json())?.data ?? {}
       const total = data.total_seconds ?? 0
+      // "Other" is time WakaTime could not attribute to a language.
       const top = (data.languages ?? [])
-        .slice()
+        .filter((l) => l.name !== "Other")
         .sort((a, b) => (b.total_seconds ?? 0) - (a.total_seconds ?? 0))
         .slice(0, 3)
         .map((l) => ({ name: l.name, share: (l.percent ?? 0) / 100 }))
