@@ -302,8 +302,7 @@ npx quartz build && node .siriusuna/check-static-refs.mjs
 | `README.md`                           | 个人主页正文;上游的 README 保留为 `README_QUARTZ.md`                   |
 | `assets/profile/`                     | 星空头图(明暗两版)、唱片墙 tile、ゴミダス 像素图                       |
 | `assets/cards/`                       | ListenBrainz / WakaTime / metrics 卡片;仓库里是占位图,由 workflow 覆盖 |
-| `profile-3d-contrib/`                 | 3D 贡献图,`yoshi389111/github-profile-3d-contrib` 随卡片一起提交       |
-| `.github/workflows/profile-cards.yml` | 每周一刷新上面四张卡;缺配置时跳过并保留占位图                          |
+| `.github/workflows/profile-cards.yml` | 每周一刷新上面三张卡;缺配置时跳过并保留占位图                          |
 | `scripts/profile/render-cards.mjs`    | ListenBrainz / WakaTime 卡片渲染(workflow 调用)                        |
 
 - `assets/profile/` 下的图是本地脚本一次性生成的,生成脚本和本地预览脚本**不入库**

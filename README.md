@@ -72,10 +72,6 @@ I hope to pursue a master's degree in Japan in the future.
   <img src="./assets/cards/metrics.svg" width="900" alt="GitHub metrics">
 </p>
 
-<p align="center">
-  <img src="./profile-3d-contrib/profile-night-view.svg" width="900" alt="3D contribution map">
-</p>
-
 </details>
 
 <br>
