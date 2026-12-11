@@ -148,19 +148,17 @@ const listeningCard = ({ mode, tracks }) => {
 
 // --------------------------------------------------------------- WakaTime ---
 
-// WakaTime sits behind a bot filter that rejects some GitHub Actions requests
-// with 403 unless they look like a browser (the same workaround athul/waka-readme
-// uses). 202 means the stats are still being computed. Both are retried.
-const BROWSER_UA =
-  "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0 Safari/537.36"
+// Reading stats needs a personal OAuth token (waka_tok_…, from
+// https://wakatime.com/oauth); plugin API keys are write-only and get 403.
+// 202 means the stats are still being computed, so that (and 429/5xx) is retried.
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 
-const summaries = async (key) => {
+const summaries = async (token) => {
   const url = "https://wakatime.com/api/v1/users/current/stats/last_7_days"
   const headers = {
-    authorization: `Basic ${Buffer.from(key).toString("base64")}`,
-    "user-agent": BROWSER_UA,
+    authorization: `Bearer ${token}`,
+    "user-agent": "siriusuna-profile",
     accept: "application/json",
   }
   let last = ""
@@ -179,7 +177,7 @@ const summaries = async (key) => {
     const body = (await res.text()).replace(/\s+/g, " ").slice(0, 160)
     last = `${res.status} ${res.headers.get("content-type") ?? ""} ${body}`
     console.log(`wakatime attempt ${attempt}: ${last}`)
-    if (![202, 403, 429, 500, 502, 503, 504].includes(res.status)) break
+    if (![202, 429, 500, 502, 503, 504].includes(res.status)) break
     await sleep(attempt * 5000)
   }
   throw new Error(`wakatime responded ${last}`)
@@ -232,7 +230,7 @@ const writeIfChanged = async (file, content) => {
 }
 
 const main = async () => {
-  const { LISTENBRAINZ_USER: lbUser, WAKATIME_API_KEY: wakatimeKey } = process.env
+  const { LISTENBRAINZ_USER: lbUser, WAKATIME_TOKEN: wakatimeToken } = process.env
 
   if (lbUser) {
     try {
@@ -244,14 +242,14 @@ const main = async () => {
     console.log("listening card skipped: LISTENBRAINZ_USER not set")
   }
 
-  if (wakatimeKey) {
+  if (wakatimeToken) {
     try {
-      await writeIfChanged("wakatime.svg", wakatimeCard(await summaries(wakatimeKey)))
+      await writeIfChanged("wakatime.svg", wakatimeCard(await summaries(wakatimeToken)))
     } catch (err) {
       console.error(`wakatime card skipped: ${err.message}`)
     }
   } else {
-    console.log("wakatime card skipped: WAKATIME_API_KEY not set")
+    console.log("wakatime card skipped: WAKATIME_TOKEN not set")
   }
 }
 

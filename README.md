@@ -85,7 +85,7 @@ I hope to pursue a master's degree in Japan in the future.
   <br>
   <sub>#ゴミダスといっしょ</sub>
   <br><br>
-  <a href="https://github.com/Siriusuna"><img src="https://komarev.com/ghpvc/?username=Siriusuna&label=%E8%A6%B3%E6%B8%AC%E8%80%85&color=6F5BB5&style=flat-square" alt="観測者 counter"></a>
+  <a href="https://github.com/Siriusuna"><img src="https://komarev.com/ghpvc/?username=Siriusuna&label=%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E8%A6%B3%E6%B8%AC%E8%80%85%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B&color=6F5BB5&style=flat-square" alt="観測者 counter"></a>
 </p>
 
 ---

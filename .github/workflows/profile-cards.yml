@@ -42,7 +42,7 @@ jobs:
       - name: Listening and WakaTime cards
         env:
           LISTENBRAINZ_USER: ${{ vars.LISTENBRAINZ_USER }}
-          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          WAKATIME_TOKEN: ${{ secrets.WAKATIME_TOKEN }}
         run: node scripts/profile/render-cards.mjs
 
       - name: Commit cards
