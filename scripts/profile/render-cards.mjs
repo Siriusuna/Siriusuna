@@ -148,29 +148,41 @@ const listeningCard = ({ mode, tracks }) => {
 
 // --------------------------------------------------------------- WakaTime ---
 
+// WakaTime sits behind a bot filter that rejects some GitHub Actions requests
+// with 403 unless they look like a browser (the same workaround athul/waka-readme
+// uses). 202 means the stats are still being computed. Both are retried.
+const BROWSER_UA =
+  "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0 Safari/537.36"
+
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
+
 const summaries = async (key) => {
-  const res = await fetch("https://wakatime.com/api/v1/users/current/summaries?range=last_7_days", {
-    headers: {
-      authorization: `Basic ${Buffer.from(key).toString("base64")}`,
-      "user-agent": "siriusuna-profile",
-    },
-  })
-  if (!res.ok) throw new Error(`wakatime responded ${res.status}`)
-  const json = await res.json()
-  const days = json?.data ?? []
-  let total = 0
-  const langs = new Map()
-  for (const day of days) {
-    total += day?.grand_total?.total_seconds ?? 0
-    for (const l of day?.languages ?? []) {
-      langs.set(l.name, (langs.get(l.name) ?? 0) + (l.total_seconds ?? 0))
-    }
+  const url = "https://wakatime.com/api/v1/users/current/stats/last_7_days"
+  const headers = {
+    authorization: `Basic ${Buffer.from(key).toString("base64")}`,
+    "user-agent": BROWSER_UA,
+    accept: "application/json",
   }
-  const top = [...langs.entries()]
-    .sort((a, b) => b[1] - a[1])
-    .slice(0, 3)
-    .map(([name, seconds]) => ({ name, share: total ? seconds / total : 0 }))
-  return { total, top }
+  let last = ""
+  for (let attempt = 1; attempt <= 4; attempt++) {
+    const res = await fetch(url, { headers })
+    if (res.status === 200) {
+      const data = (await res.json())?.data ?? {}
+      const total = data.total_seconds ?? 0
+      const top = (data.languages ?? [])
+        .slice()
+        .sort((a, b) => (b.total_seconds ?? 0) - (a.total_seconds ?? 0))
+        .slice(0, 3)
+        .map((l) => ({ name: l.name, share: (l.percent ?? 0) / 100 }))
+      return { total, top }
+    }
+    const body = (await res.text()).replace(/\s+/g, " ").slice(0, 160)
+    last = `${res.status} ${res.headers.get("content-type") ?? ""} ${body}`
+    console.log(`wakatime attempt ${attempt}: ${last}`)
+    if (![202, 403, 429, 500, 502, 503, 504].includes(res.status)) break
+    await sleep(attempt * 5000)
+  }
+  throw new Error(`wakatime responded ${last}`)
 }
 
 const duration = (seconds) => {

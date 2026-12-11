@@ -20,12 +20,12 @@ jobs:
   cards:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: siriusuna
           fetch-depth: 0
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: 22
 
@@ -73,7 +73,6 @@ jobs:
           base: header, activity, community, repositories
           config_display: large
           config_timezone: Asia/Shanghai
-          config_theme: dark
           plugin_languages: yes
           plugin_languages_analysis_timeout: 15
           plugin_languages_limit: 6
