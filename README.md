@@ -7,18 +7,14 @@
 
 <h1 align="center">Siriusuna</h1>
 
-<p align="center"><sub>異世界から来た歌を、まだ聴いている</sub></p>
+<p align="center"><sub>新しい物語を紡ぐ</sub></p>
 
 <p align="center">
-  <a href="https://siriusuna.top"><b>digital garden</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://wang-zhonghan.github.io">academic home</a>
-  &nbsp;·&nbsp;
-  <a href="https://x.com/Salieri1122">X</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/zhonghan-wang">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="https://orcid.org/0009-0009-1451-5412">ORCID</a>
+  <a href="https://siriusuna.top"><img src="https://img.shields.io/badge/digital%20garden-0D0A1C?style=flat-square&labelColor=0D0A1C&color=0D0A1C&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTEyIDBsMS43NSA4LjNhMy42IDMuNiAwIDAgMCAxLjk1IDEuOTVMMjQgMTJsLTguMyAxLjc1YTMuNiAzLjYgMCAwIDAtMS45NSAxLjk1TDEyIDI0bC0xLjc1LTguM2EzLjYgMy42IDAgMCAwLTEuOTUtMS45NUwwIDEybDguMy0xLjc1YTMuNiAzLjYgMCAwIDAgMS45NS0xLjk1eiIvPjwvc3ZnPgo%3D&logoColor=%23C9B6FF" alt="digital garden"></a>
+  <a href="https://wang-zhonghan.github.io"><img src="https://img.shields.io/badge/academic%20home-0D0A1C?style=flat-square&labelColor=0D0A1C&color=0D0A1C&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiIgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlciPgogIDxyZWN0IHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgcng9IjciIGZpbGw9IiMxNDE2MTkiLz4KICA8cGF0aCBkPSJNNi40IDkgTDExIDIzIEwxNiAxNC4yIEwyMSAyMyBMMjUuNiA5IgogICAgICAgIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2UwMzEzMSIgc3Ryb2tlLXdpZHRoPSIzLjQiCiAgICAgICAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8%2BCjwvc3ZnPgo%3D" alt="academic home"></a>
+  <a href="https://x.com/Salieri1122"><img src="https://img.shields.io/badge/x.com-0D0A1C?style=flat-square&labelColor=0D0A1C&color=0D0A1C&logo=x&logoColor=%23EAE6FF" alt="x.com"></a>
+  <a href="https://www.linkedin.com/in/zhonghan-wang"><img src="https://img.shields.io/badge/LinkedIn-0D0A1C?style=flat-square&labelColor=0D0A1C&color=0D0A1C&logo=linkedin&logoColor=%23EAE6FF" alt="LinkedIn"></a>
+  <a href="https://orcid.org/0009-0009-1451-5412"><img src="https://img.shields.io/badge/ORCID-0D0A1C?style=flat-square&labelColor=0D0A1C&color=0D0A1C&logo=orcid&logoColor=%23A6CE39" alt="ORCID"></a>
 </p>
 
 <br>
@@ -65,7 +61,7 @@ I hope to pursue a master's degree in Japan in the future.
 </p>
 
 <details>
-<summary><sub>github, folded away</sub></summary>
+<summary>GitHub Status</summary>
 <br>
 
 <p align="center">
@@ -84,11 +80,7 @@ I hope to pursue a master's degree in Japan in the future.
   <a href="https://github.com/Siriusuna"><img src="https://komarev.com/ghpvc/?username=Siriusuna&label=%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E8%A6%B3%E6%B8%AC%E8%80%85%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B&color=6F5BB5&style=flat-square" alt="観測者 counter"></a>
 </p>
 
----
-
-<sub>This repository also holds the source of [siriusuna.top](https://siriusuna.top), built with
-Quartz — the site itself lives in the `content` submodule. See
-[README_QUARTZ.md](./README_QUARTZ.md) for the build instructions.</sub>
+<p align="center"><sub>・・　・ー・・　ーーー　・・・ー　・　ー・ーー　ーーー　・・ー</sub></p>
 
 <sub>Fan-made and unaffiliated. ヰ世界情緒 and ゴミダス belong to ヰ世界情緒 and KAMITSUBAKI STUDIO.
 The covers are dithered from the official releases; the artwork, song titles and quoted lines
