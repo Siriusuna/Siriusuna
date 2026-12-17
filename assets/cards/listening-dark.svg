@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 204" width="720" height="204" role="img" aria-label="ACOUSTIC RECORD · LISTENBRAINZ">
+  <defs>
+    <linearGradient id="lb-dark-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#090714"/>
+      <stop offset="1" stop-color="#120D24"/>
+    </linearGradient>
+    <radialGradient id="lb-dark-halo" cx="0.88" cy="0.14" r="0.55">
+      <stop offset="0" stop-color="#CBD9FF" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#CBD9FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="719" height="203" rx="6" fill="url(#lb-dark-bg)" stroke="#2E2556"/>
+  <rect x="0.5" y="0.5" width="719" height="203" rx="6" fill="url(#lb-dark-halo)"/>
+
+  <g>
+    <circle cx="38.5" cy="48.7" r="0.97" fill="#FFFFFF" opacity="0.31"/>
+    <circle cx="114.9" cy="172.5" r="0.75" fill="#FFFFFF" opacity="0.26"/>
+    <circle cx="495.4" cy="133.3" r="1.00" fill="#FFFFFF" opacity="0.29"/>
+    <circle cx="202.3" cy="127.3" r="1.02" fill="#FFFFFF" opacity="0.13"/>
+    <circle cx="173.1" cy="43.7" r="0.69" fill="#FFFFFF" opacity="0.21"/>
+    <circle cx="517.6" cy="130.3" r="1.13" fill="#FFFFFF" opacity="0.37"/>
+    <circle cx="145.3" cy="27.4" r="0.95" fill="#FFFFFF" opacity="0.14"/>
+    <circle cx="306.3" cy="71.0" r="0.72" fill="#FFFFFF" opacity="0.21"/>
+    <circle cx="640.4" cy="120.3" r="0.96" fill="#FFFFFF" opacity="0.30"/>
+    <circle cx="44.4" cy="111.4" r="0.73" fill="#FFFFFF" opacity="0.12"/>
+    <circle cx="506.6" cy="87.0" r="0.89" fill="#FFFFFF" opacity="0.37"/>
+    <circle cx="194.3" cy="121.8" r="0.60" fill="#FFFFFF" opacity="0.15"/>
+    <circle cx="107.0" cy="17.4" r="0.68" fill="#FFFFFF" opacity="0.35"/>
+    <circle cx="316.6" cy="75.9" r="1.16" fill="#FFFFFF" opacity="0.28"/>
+    <circle cx="447.7" cy="23.7" r="0.77" fill="#FFFFFF" opacity="0.19"/>
+    <circle cx="24.5" cy="36.1" r="1.07" fill="#FFFFFF" opacity="0.32"/>
+    <circle cx="618.9" cy="175.6" r="0.74" fill="#FFFFFF" opacity="0.19"/>
+    <circle cx="58.7" cy="161.6" r="0.99" fill="#FFFFFF" opacity="0.33"/>
+    <circle cx="196.2" cy="98.0" r="0.85" fill="#FFFFFF" opacity="0.32"/>
+    <circle cx="258.8" cy="168.6" r="0.98" fill="#FFFFFF" opacity="0.37"/>
+    <circle cx="412.9" cy="184.1" r="1.13" fill="#FFFFFF" opacity="0.27"/>
+    <circle cx="142.9" cy="48.6" r="0.82" fill="#FFFFFF" opacity="0.30"/>
+    <circle cx="312.1" cy="141.1" r="0.77" fill="#FFFFFF" opacity="0.11"/>
+    <circle cx="471.4" cy="132.8" r="0.67" fill="#FFFFFF" opacity="0.37"/>
+  </g>
+  <g>
+    <line x1="36" y1="0.5" x2="36" y2="5.5" stroke="#4C407C" stroke-width="0.7" opacity="0.55"/>
+    <line x1="64" y1="0.5" x2="64" y2="3" stroke="#4C407C" stroke-width="0.7" opacity="0.3"/>
+    <line x1="92" y1="0.5" x2="92" y2="3" stroke="#4C407C" stroke-width="0.7" opacity="0.3"/>
+    <line x1="120" y1="0.5" x2="120" y2="3" stroke="#4C407C" stroke-width="0.7" opacity="0.3"/>
+    <line x1="148" y1="0.5" x2="148" y2="5.5" stroke="#4C407C" stroke-width="0.7" opacity="0.55"/>
+    <line x1="176" y1="0.5" x2="176" y2="3" stroke="#4C407C" stroke-width="0.7" opacity="0.3"/>
+    <line x1="204" y1="0.5" x2="204" y2="3" stroke="#4C407C" stroke-width="0.7" opacity="0.3"/>
+    <line x1="232" y1="0.5" x2="232" y2="3" stroke="#4C407C" stroke-width="0.7" opacity="0.3"/>
+    <line x1="260" y1="0.5" x2="260" y2="5.5" stroke="#4C407C" stroke-width="0.7" opacity="0.55"/>
+    <line x1="288" y1="0.5" x2="288" y2="3" stroke="#4C407C" stroke-width="0.7" opacity="0.3"/>
+    <line x1="316" y1="0.5" x2="316" y2="3" stroke="#4C407C" stroke-width="0.7" opacity="0.3"/>
+    <line x1="344" y1="0.5" x2="344" y2="3" stroke="#4C407C" stroke-width="0.7" opacity="0.3"/>
+    <line x1="372" y1="0.5" x2="372" y2="5.5" stroke="#4C407C" stroke-width="0.7" opacity="0.55"/>
+    <line x1="400" y1="0.5" x2="400" y2="3" stroke="#4C407C" stroke-width="0.7" opacity="0.3"/>
+    <line x1="428" y1="0.5" x2="428" y2="3" stroke="#4C407C" stroke-width="0.7" opacity="0.3"/>
+    <line x1="456" y1="0.5" x2="456" y2="3" stroke="#4C407C" stroke-width="0.7" opacity="0.3"/>
+    <line x1="484" y1="0.5" x2="484" y2="5.5" stroke="#4C407C" stroke-width="0.7" opacity="0.55"/>
+    <line x1="512" y1="0.5" x2="512" y2="3" stroke="#4C407C" stroke-width="0.7" opacity="0.3"/>
+    <line x1="540" y1="0.5" x2="540" y2="3" stroke="#4C407C" stroke-width="0.7" opacity="0.3"/>
+    <line x1="568" y1="0.5" x2="568" y2="3" stroke="#4C407C" stroke-width="0.7" opacity="0.3"/>
+    <line x1="596" y1="0.5" x2="596" y2="5.5" stroke="#4C407C" stroke-width="0.7" opacity="0.55"/>
+    <line x1="624" y1="0.5" x2="624" y2="3" stroke="#4C407C" stroke-width="0.7" opacity="0.3"/>
+    <line x1="652" y1="0.5" x2="652" y2="3" stroke="#4C407C" stroke-width="0.7" opacity="0.3"/>
+    <line x1="680" y1="0.5" x2="680" y2="3" stroke="#4C407C" stroke-width="0.7" opacity="0.3"/>
+  </g>
+  <path d="M 10 19 V 10 H 19 M 701 10 H 710 V 19 M 10 185 V 194 H 19 M 701 194 H 710 V 185" fill="none" stroke="#4C407C" stroke-width="0.8" opacity="0.55"/>
+
+  <!-- Header band -->
+  <g transform="translate(26, 22) scale(0.46)">
+    <path d="M12 0l1.75 8.3a3.6 3.6 0 0 0 1.95 1.95L24 12l-8.3 1.75a3.6 3.6 0 0 0-1.95 1.95L12 24l-1.75-8.3a3.6 3.6 0 0 0-1.95-1.95L0 12l8.3-1.75a3.6 3.6 0 0 0 1.95-1.95z" fill="#B8A6F5"/>
+  </g>
+  <text x="44" y="31" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="2.8" fill="#B8A6F5">LOG 01</text>
+  <text x="114" y="31" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="2.4" fill="#7E72AC">ACOUSTIC RECORD · LISTENBRAINZ</text>
+  <text x="694" y="31" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="2.0" fill="#51477A">12.07–12.13</text>
+  <line x1="26" y1="43" x2="694" y2="43" stroke="#231C42" stroke-width="0.8"/>
+
+  <text x="26" y="72" font-family="Georgia, 'Times New Roman', 'Hiragino Mincho ProN', 'Yu Mincho', serif" font-size="30" letter-spacing="0.5" fill="#EAE4FF">715</text>
+  <text x="26" y="89" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" letter-spacing="2.4" fill="#7E72AC">SCROBBLES · 449 UNIQUE</text>
+  <line x1="26" y1="144" x2="202" y2="144" stroke="#231C42" stroke-width="0.8"/>
+  <rect x="28" y="124" width="14" height="20" rx="1.5" fill="#8D79D9" opacity="0.72"/>
+  <text x="35" y="156" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.5" letter-spacing="0.6" fill="#51477A">M</text>
+  <rect x="54" y="116" width="14" height="28" rx="1.5" fill="#8D79D9" opacity="0.72"/>
+  <text x="61" y="156" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.5" letter-spacing="0.6" fill="#51477A">T</text>
+  <rect x="80" y="106" width="14" height="38" rx="1.5" fill="#C6B5FF" opacity="0.95"/>
+  <text x="87" y="156" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.5" letter-spacing="0.6" fill="#B8A6F5">W</text>
+  <rect x="106" y="114" width="14" height="30" rx="1.5" fill="#8D79D9" opacity="0.72"/>
+  <text x="113" y="156" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.5" letter-spacing="0.6" fill="#51477A">T</text>
+  <rect x="132" y="121" width="14" height="23" rx="1.5" fill="#8D79D9" opacity="0.72"/>
+  <text x="139" y="156" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.5" letter-spacing="0.6" fill="#51477A">F</text>
+  <rect x="158" y="135" width="14" height="9" rx="1.5" fill="#8D79D9" opacity="0.72"/>
+  <text x="165" y="156" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.5" letter-spacing="0.6" fill="#51477A">S</text>
+  <rect x="184" y="120" width="14" height="24" rx="1.5" fill="#8D79D9" opacity="0.72"/>
+  <text x="191" y="156" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.5" letter-spacing="0.6" fill="#51477A">S</text>
+  <line x1="224" y1="54" x2="224" y2="162" stroke="#231C42" stroke-width="0.8"/>
+  <text x="246" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="1.4" fill="#B8A6F5">01</text>
+  <text x="276" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="12.5" font-weight="600" fill="#EAE4FF">かたちなきもの</text>
+  <text x="646" y="74" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="9.5" fill="#7E72AC">ヰ世界情緒 · 色彩β</text>
+  <text x="694" y="74" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.8" fill="#B8A6F5">×15</text>
+  <rect x="276" y="83" width="418" height="2" rx="1" fill="#1A1434"/>
+  <rect x="276" y="83" width="418" height="2" rx="1" fill="#C6B5FF"/>
+  <line x1="246" y1="91" x2="694" y2="91" stroke="#231C42" stroke-width="0.6" opacity="0.7"/>
+  <text x="246" y="110" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="1.4" fill="#51477A">02</text>
+  <text x="276" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="12.5" font-weight="500" fill="#EAE4FF">追憶</text>
+  <text x="646" y="110" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="9.5" fill="#7E72AC">V.W.P · 反転</text>
+  <text x="694" y="110" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.8" fill="#7E72AC">×12</text>
+  <rect x="276" y="119" width="418" height="2" rx="1" fill="#1A1434"/>
+  <rect x="276" y="119" width="334" height="2" rx="1" fill="#8D79D9"/>
+  <line x1="246" y1="127" x2="694" y2="127" stroke="#231C42" stroke-width="0.6" opacity="0.7"/>
+  <text x="246" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="1.4" fill="#51477A">03</text>
+  <text x="276" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="12.5" font-weight="500" fill="#EAE4FF">鳥の詩</text>
+  <text x="646" y="146" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="9.5" fill="#7E72AC">ヰ世界情緒 · CANDY LIVE</text>
+  <text x="694" y="146" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.8" fill="#7E72AC">×9</text>
+  <rect x="276" y="155" width="418" height="2" rx="1" fill="#1A1434"/>
+  <rect x="276" y="155" width="251" height="2" rx="1" fill="#5E4EA2"/>
+
+  <!-- Footer band -->
+  <line x1="26" y1="172" x2="694" y2="172" stroke="#231C42" stroke-width="0.8"/>
+  <text x="26" y="186" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" letter-spacing="2.0" fill="#51477A">OBSERVATORY LOG · LISTENBRAINZ</text>
+  <text x="694" y="186" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" letter-spacing="2.0" fill="#51477A">SYNCED 2026.12.17</text>
+</svg>

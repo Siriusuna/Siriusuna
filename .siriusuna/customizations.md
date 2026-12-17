@@ -297,13 +297,13 @@ npx quartz build && node .siriusuna/check-static-refs.mjs
 本仓库同时是 `Siriusuna/Siriusuna` profile 仓库,根目录 `README.md` 就是 GitHub 个人主页。
 以下文件都只服务于那一页,**不参与 Quartz 构建**:
 
-| 位置                                  | 做什么                                                                 |
-| ------------------------------------- | ---------------------------------------------------------------------- |
-| `README.md`                           | 个人主页正文;上游的 README 保留为 `README_QUARTZ.md`                   |
-| `assets/profile/`                     | 星空头图(明暗两版)、唱片墙 tile、ゴミダス 像素图                       |
-| `assets/cards/`                       | ListenBrainz / WakaTime / metrics 卡片;仓库里是占位图,由 workflow 覆盖 |
-| `.github/workflows/profile-cards.yml` | 每周一刷新上面三张卡;缺配置时跳过并保留占位图                          |
-| `scripts/profile/render-cards.mjs`    | ListenBrainz / WakaTime 卡片渲染(workflow 调用)                        |
+| 位置                                  | 做什么                                                                              |
+| ------------------------------------- | ----------------------------------------------------------------------------------- |
+| `README.md`                           | 个人主页正文;上游的 README 保留为 `README_QUARTZ.md`                                |
+| `assets/profile/`                     | 星空头图(明暗两版)、唱片墙 tile、ゴミダス 像素图                                    |
+| `assets/cards/`                       | ListenBrainz / WakaTime / GitHub Observatory 卡片(明暗双版);由 workflow 自动刷新    |
+| `.github/workflows/profile-cards.yml` | 每周二(UTC 04:17)错峰刷新上面三张卡;缺配置时跳过并保留旧图                          |
+| `scripts/profile/render-cards.mjs`    | 三张卡片的统一 SVG 渲染脚本(ListenBrainz + WakaTime + GitHub GraphQL,workflow 调用) |
 
 - `assets/profile/` 下的图是本地脚本一次性生成的,生成脚本和本地预览脚本**不入库**
   (在 `.git/info/exclude` 里),封面原图也不入库。要改图就重新生成后直接替换 SVG。

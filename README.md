@@ -42,7 +42,7 @@ The rest of my time goes into research. Papers are in progress; the
 Now my research centers on **vision-language models (VLMs) for medicine and AI for science(AI4S).**
 I hope to pursue a master's degree in Japan in the future.
 
-## On repeat
+## Music
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=25h5UW0vVck"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/records/71-towa-dark.svg"><img src="./assets/profile/records/71-towa-light.svg" width="31%" alt="永久に枯れぬ花, from 巡心 (2027). Opens the music video."></picture></a>
@@ -50,27 +50,36 @@ I hope to pursue a master's degree in Japan in the future.
   <a href="https://www.youtube.com/watch?v=UKZt1vq8bKI"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/records/10-sirius-dark.svg"><img src="./assets/profile/records/10-sirius-light.svg" width="31%" alt="シリウスの心臓, from 創生 (2021). Opens the music video."></picture></a>
 </p>
 
+<p align="center"><sub>・・　・ー・・　ーーー　・・・ー　・　ー・ーー　ーーー　・・ー</sub></p>
+
 <p align="center">
-  <img src="./assets/cards/listening.svg" width="460" alt="Listening, from ListenBrainz">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/listening-dark.svg">
+    <img src="./assets/cards/listening-light.svg" width="720" alt="Listening, from ListenBrainz">
+  </picture>
 </p>
 
 ## Numbers
 
 <p align="center">
-  <img src="./assets/cards/wakatime.svg" width="460" alt="Weekly WakaTime summary">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/wakatime-dark.svg">
+    <img src="./assets/cards/wakatime-light.svg" width="720" alt="Weekly WakaTime summary">
+  </picture>
 </p>
 
-<details>
-<summary>GitHub Status</summary>
-<br>
+## Status
 
 <p align="center">
-  <img src="./assets/cards/metrics.svg" width="900" alt="GitHub metrics">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/metrics-dark.svg">
+    <img src="./assets/cards/metrics-light.svg" width="720" alt="GitHub Observatory metrics">
+  </picture>
 </p>
 
-</details>
-
 <br>
+
+<p align="center"><sub>・・　・ー・・　ーーー　・・・ー　・　ー・ーー　ーーー　・・ー</sub></p>
 
 <p align="center">
   <a href="https://x.com/hashtag/%E3%82%B4%E3%83%9F%E3%83%80%E3%82%B9%E3%81%A8%E3%81%84%E3%81%A3%E3%81%97%E3%82%87"><img src="./assets/profile/gomidasu.svg" alt="ゴミダス, watching"></a>

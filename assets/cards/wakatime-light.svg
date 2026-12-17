@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 204" width="720" height="204" role="img" aria-label="TELEMETRY · WAKATIME">
+  <defs>
+    <linearGradient id="wt-light-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FBF9FF"/>
+      <stop offset="1" stop-color="#F0EBFA"/>
+    </linearGradient>
+    <radialGradient id="wt-light-halo" cx="0.88" cy="0.14" r="0.55">
+      <stop offset="0" stop-color="#A38BEA" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#A38BEA" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="719" height="203" rx="6" fill="url(#wt-light-bg)" stroke="#D8CFF0"/>
+  <rect x="0.5" y="0.5" width="719" height="203" rx="6" fill="url(#wt-light-halo)"/>
+
+  <g>
+    <circle cx="293.6" cy="186.2" r="0.49" fill="#2B2148" opacity="0.23"/>
+    <circle cx="451.1" cy="157.1" r="0.48" fill="#2B2148" opacity="0.34"/>
+    <circle cx="289.7" cy="67.9" r="1.05" fill="#2B2148" opacity="0.29"/>
+    <circle cx="488.8" cy="31.0" r="1.05" fill="#2B2148" opacity="0.30"/>
+    <circle cx="390.5" cy="71.3" r="0.65" fill="#2B2148" opacity="0.29"/>
+    <circle cx="276.0" cy="22.3" r="1.03" fill="#2B2148" opacity="0.16"/>
+    <circle cx="125.5" cy="179.5" r="1.14" fill="#2B2148" opacity="0.28"/>
+    <circle cx="248.7" cy="67.0" r="0.91" fill="#2B2148" opacity="0.28"/>
+    <circle cx="321.0" cy="40.0" r="1.14" fill="#2B2148" opacity="0.27"/>
+    <circle cx="521.3" cy="131.5" r="1.07" fill="#2B2148" opacity="0.31"/>
+    <circle cx="42.5" cy="184.3" r="0.65" fill="#2B2148" opacity="0.31"/>
+    <circle cx="370.1" cy="132.1" r="0.88" fill="#2B2148" opacity="0.24"/>
+    <circle cx="661.9" cy="156.7" r="1.15" fill="#2B2148" opacity="0.14"/>
+    <circle cx="495.4" cy="177.9" r="0.46" fill="#2B2148" opacity="0.18"/>
+    <circle cx="411.9" cy="32.5" r="0.80" fill="#2B2148" opacity="0.26"/>
+    <circle cx="328.1" cy="105.1" r="0.85" fill="#2B2148" opacity="0.19"/>
+    <circle cx="628.4" cy="131.7" r="0.86" fill="#2B2148" opacity="0.19"/>
+    <circle cx="248.0" cy="34.1" r="0.75" fill="#2B2148" opacity="0.18"/>
+    <circle cx="26.4" cy="99.6" r="0.58" fill="#2B2148" opacity="0.25"/>
+    <circle cx="172.1" cy="93.2" r="0.50" fill="#2B2148" opacity="0.28"/>
+    <circle cx="476.7" cy="92.3" r="0.72" fill="#2B2148" opacity="0.14"/>
+    <circle cx="263.6" cy="82.2" r="0.57" fill="#2B2148" opacity="0.15"/>
+    <circle cx="602.8" cy="46.4" r="0.90" fill="#2B2148" opacity="0.22"/>
+    <circle cx="490.1" cy="130.5" r="0.99" fill="#2B2148" opacity="0.18"/>
+  </g>
+  <g>
+    <line x1="36" y1="0.5" x2="36" y2="5.5" stroke="#B3A4DC" stroke-width="0.7" opacity="0.55"/>
+    <line x1="64" y1="0.5" x2="64" y2="3" stroke="#B3A4DC" stroke-width="0.7" opacity="0.3"/>
+    <line x1="92" y1="0.5" x2="92" y2="3" stroke="#B3A4DC" stroke-width="0.7" opacity="0.3"/>
+    <line x1="120" y1="0.5" x2="120" y2="3" stroke="#B3A4DC" stroke-width="0.7" opacity="0.3"/>
+    <line x1="148" y1="0.5" x2="148" y2="5.5" stroke="#B3A4DC" stroke-width="0.7" opacity="0.55"/>
+    <line x1="176" y1="0.5" x2="176" y2="3" stroke="#B3A4DC" stroke-width="0.7" opacity="0.3"/>
+    <line x1="204" y1="0.5" x2="204" y2="3" stroke="#B3A4DC" stroke-width="0.7" opacity="0.3"/>
+    <line x1="232" y1="0.5" x2="232" y2="3" stroke="#B3A4DC" stroke-width="0.7" opacity="0.3"/>
+    <line x1="260" y1="0.5" x2="260" y2="5.5" stroke="#B3A4DC" stroke-width="0.7" opacity="0.55"/>
+    <line x1="288" y1="0.5" x2="288" y2="3" stroke="#B3A4DC" stroke-width="0.7" opacity="0.3"/>
+    <line x1="316" y1="0.5" x2="316" y2="3" stroke="#B3A4DC" stroke-width="0.7" opacity="0.3"/>
+    <line x1="344" y1="0.5" x2="344" y2="3" stroke="#B3A4DC" stroke-width="0.7" opacity="0.3"/>
+    <line x1="372" y1="0.5" x2="372" y2="5.5" stroke="#B3A4DC" stroke-width="0.7" opacity="0.55"/>
+    <line x1="400" y1="0.5" x2="400" y2="3" stroke="#B3A4DC" stroke-width="0.7" opacity="0.3"/>
+    <line x1="428" y1="0.5" x2="428" y2="3" stroke="#B3A4DC" stroke-width="0.7" opacity="0.3"/>
+    <line x1="456" y1="0.5" x2="456" y2="3" stroke="#B3A4DC" stroke-width="0.7" opacity="0.3"/>
+    <line x1="484" y1="0.5" x2="484" y2="5.5" stroke="#B3A4DC" stroke-width="0.7" opacity="0.55"/>
+    <line x1="512" y1="0.5" x2="512" y2="3" stroke="#B3A4DC" stroke-width="0.7" opacity="0.3"/>
+    <line x1="540" y1="0.5" x2="540" y2="3" stroke="#B3A4DC" stroke-width="0.7" opacity="0.3"/>
+    <line x1="568" y1="0.5" x2="568" y2="3" stroke="#B3A4DC" stroke-width="0.7" opacity="0.3"/>
+    <line x1="596" y1="0.5" x2="596" y2="5.5" stroke="#B3A4DC" stroke-width="0.7" opacity="0.55"/>
+    <line x1="624" y1="0.5" x2="624" y2="3" stroke="#B3A4DC" stroke-width="0.7" opacity="0.3"/>
+    <line x1="652" y1="0.5" x2="652" y2="3" stroke="#B3A4DC" stroke-width="0.7" opacity="0.3"/>
+    <line x1="680" y1="0.5" x2="680" y2="3" stroke="#B3A4DC" stroke-width="0.7" opacity="0.3"/>
+  </g>
+  <path d="M 10 19 V 10 H 19 M 701 10 H 710 V 19 M 10 185 V 194 H 19 M 701 194 H 710 V 185" fill="none" stroke="#B3A4DC" stroke-width="0.8" opacity="0.55"/>
+
+  <!-- Header band -->
+  <g transform="translate(26, 22) scale(0.46)">
+    <path d="M12 0l1.75 8.3a3.6 3.6 0 0 0 1.95 1.95L24 12l-8.3 1.75a3.6 3.6 0 0 0-1.95 1.95L12 24l-1.75-8.3a3.6 3.6 0 0 0-1.95-1.95L0 12l8.3-1.75a3.6 3.6 0 0 0 1.95-1.95z" fill="#5D4B9E"/>
+  </g>
+  <text x="44" y="31" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="2.8" fill="#5D4B9E">LOG 02</text>
+  <text x="114" y="31" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="2.4" fill="#7568A1">TELEMETRY · WAKATIME</text>
+  <text x="694" y="31" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="2.0" fill="#9D91C4">LAST 7D</text>
+  <line x1="26" y1="43" x2="694" y2="43" stroke="#E3DCF5" stroke-width="0.8"/>
+
+  <text x="26" y="78" font-family="Georgia, 'Times New Roman', 'Hiragino Mincho ProN', 'Yu Mincho', serif" font-size="31" letter-spacing="0.4" fill="#221A3B">33h 01m</text>
+  <text x="26" y="96" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" letter-spacing="2.4" fill="#7568A1">TOTAL CODED · 7 DAYS</text>
+  <line x1="26" y1="112" x2="210" y2="112" stroke="#E3DCF5" stroke-width="0.7"/>
+  <text x="26" y="131" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" letter-spacing="2.0" fill="#9D91C4">DAILY AVG</text>
+  <text x="210" y="131" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#473B6D">4h 43m</text>
+  <text x="26" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" letter-spacing="2.0" fill="#9D91C4">TOP LANG</text>
+  <text x="210" y="152" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#5D4B9E">Markdown</text>
+  <line x1="234" y1="54" x2="234" y2="162" stroke="#E3DCF5" stroke-width="0.8"/>
+  <rect x="258" y="60" width="436" height="5" rx="2.5" fill="#E6DFF6"/>
+  <rect x="258" y="60" width="201" height="5" rx="2.5" fill="#5C499E"/>
+  <rect x="461" y="60" width="48" height="5" rx="1" fill="#7F6CC0"/>
+  <rect x="511" y="60" width="35" height="5" rx="1" fill="#A696DB"/>
+  <circle cx="262" cy="92.5" r="2.6" fill="#5C499E"/>
+  <text x="274" y="96" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="0.6" fill="#221A3B">Markdown</text>
+  <rect x="368" y="90" width="226" height="4" rx="2" fill="#E6DFF6"/>
+  <rect x="368" y="90" width="104" height="4" rx="2" fill="#5C499E"/>
+  <text x="694" y="96" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.6" fill="#5D4B9E">46%</text>
+  <text x="656" y="96" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#9D91C4">15h 11m</text>
+  <circle cx="262" cy="120.5" r="2.6" fill="#7F6CC0"/>
+  <text x="274" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="0.6" fill="#473B6D">TeX</text>
+  <rect x="368" y="118" width="226" height="4" rx="2" fill="#E6DFF6"/>
+  <rect x="368" y="118" width="25" height="4" rx="2" fill="#7F6CC0"/>
+  <text x="694" y="124" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.6" fill="#7568A1">11%</text>
+  <text x="656" y="124" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#9D91C4">3h 38m</text>
+  <circle cx="262" cy="148.5" r="2.6" fill="#A696DB"/>
+  <text x="274" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="0.6" fill="#473B6D">Python</text>
+  <rect x="368" y="146" width="226" height="4" rx="2" fill="#E6DFF6"/>
+  <rect x="368" y="146" width="18" height="4" rx="2" fill="#A696DB"/>
+  <text x="694" y="152" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.6" fill="#7568A1">8%</text>
+  <text x="656" y="152" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#9D91C4">2h 38m</text>
+
+  <!-- Footer band -->
+  <line x1="26" y1="172" x2="694" y2="172" stroke="#E3DCF5" stroke-width="0.8"/>
+  <text x="26" y="186" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" letter-spacing="2.0" fill="#9D91C4">OBSERVATORY LOG · WAKATIME</text>
+  <text x="694" y="186" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" letter-spacing="2.0" fill="#9D91C4">SYNCED 2026.12.17</text>
+</svg>

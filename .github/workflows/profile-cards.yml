@@ -1,12 +1,16 @@
 name: profile cards
 
-# Regenerates the images used by the profile README (assets/cards/*.svg).
-# Every card is rendered locally in this repository — no third-party image host
-# is involved except the komarev counter, which lives in the README itself.
+# Regenerates the dark/light SVGs used by the profile README (assets/cards/*.svg).
+# All three cards (ListenBrainz, WakaTime, GitHub Observatory) are rendered
+# locally by scripts/profile/render-cards.mjs — no third-party image host or
+# Docker action required.
 
 on:
   schedule:
-    - cron: "23 3 * * 1" # Mondays, 03:23 UTC
+    # Tuesdays, 04:17 UTC (12:17 Asia/Shanghai): avoids Monday UTC peak queue
+    # congestion and runs after ListenBrainz finishes computing the previous
+    # week's top recordings.
+    - cron: "17 4 * * 2"
   workflow_dispatch:
 
 permissions:
@@ -29,19 +33,21 @@ jobs:
         with:
           node-version: 22
 
-      # Rewrites assets/cards/listening.svg and wakatime.svg; leaves the placeholders
-      # in place when the matching setting is missing.
-      - name: Listening and WakaTime cards
+      # Rewrites assets/cards/{listening,wakatime,metrics}-{dark,light}.svg;
+      # leaves checked-in cards untouched when a matching token/setting is absent.
+      - name: Render profile cards
         env:
           LISTENBRAINZ_USER: ${{ vars.LISTENBRAINZ_USER }}
           WAKATIME_TOKEN: ${{ secrets.WAKATIME_TOKEN }}
+          GITHUB_METRICS_TOKEN: ${{ secrets.METRICS_TOKEN || github.token }}
+          GITHUB_USER: ${{ github.repository_owner }}
         run: node scripts/profile/render-cards.mjs
 
       - name: Commit cards
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/cards/listening.svg assets/cards/wakatime.svg
+          git add assets/cards/*.svg
           if git diff --cached --quiet; then
             echo "cards unchanged"
           else
@@ -49,28 +55,3 @@ jobs:
             git pull --rebase --autostash origin siriusuna
             git push origin HEAD:siriusuna
           fi
-
-      # Commits assets/cards/metrics.svg by itself. Needs a PAT with the `repo`
-      # scope; without one it fails softly and the placeholder stays.
-      - name: GitHub metrics
-        continue-on-error: true
-        uses: lowlighter/metrics@latest
-        with:
-          filename: assets/cards/metrics.svg
-          token: ${{ secrets.METRICS_TOKEN || github.token }}
-          user: ${{ github.repository_owner }}
-          output_action: commit
-          committer_branch: siriusuna
-          committer_message: "chore(profile): refresh github metrics"
-          base: header, activity, community, repositories
-          config_display: large
-          config_timezone: Asia/Shanghai
-          plugin_languages: yes
-          plugin_languages_analysis_timeout: 15
-          plugin_languages_limit: 6
-          plugin_languages_sections: most-used
-          plugin_isocalendar: yes
-          plugin_isocalendar_duration: full-year
-          plugin_habits: yes
-          plugin_habits_facts: yes
-          plugin_habits_charts: no
